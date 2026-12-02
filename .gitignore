@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.venv-1
+
+# Environment variables
+.env
+.env.example
+*.local
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

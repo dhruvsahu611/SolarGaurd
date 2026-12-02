@@ -1,0 +1,82 @@
+{
+  "users": [
+    {
+      "id": "usr_1795943042005",
+      "name": "Krishna",
+      "email": "krishna@gmail.com",
+      "pincode": "454545",
+      "passwordHash": "$2b$10$IdLKhgjfzz6YoaDC4NpzIeerYYk50QFAcbkeFKmGmfVnPkl8emBsK",
+      "createdAt": "2026-11-29T09:04:02.005Z"
+    },
+    {
+      "id": "usr_1796193836349",
+      "name": "Dhruv Sahu",
+      "email": "nfsdlkn@gmail.com",
+      "pincode": "",
+      "passwordHash": "$2b$10$bHC.s0mkZm52iINKyQDFIOMD4TB89A0zpn6piMn0qQpbA0uH.7SZ.",
+      "createdAt": "2026-12-02T06:43:56.349Z"
+    }
+  ],
+  "plants": [
+    {
+      "_id": "plt_1795943317290",
+      "userId": "usr_1795943042005",
+      "name": "Rooftop Solar 5kW",
+      "systemSizeKw": 5,
+      "pincode": "462001",
+      "lat": 23.2599,
+      "lon": 66.4126,
+      "performanceRatio": 0.8,
+      "tariffRatePerUnit": 6.5,
+      "year1WarrantyPct": 97,
+      "annualDegradationPct": 0.5,
+      "createdAt": "2026-11-29T09:08:37.291Z"
+    }
+  ],
+  "logs": [
+    {
+      "_id": "log_1795943398584",
+      "plantId": "plt_1795943317290",
+      "date": "2026-11-26",
+      "actualKwh": 19.5,
+      "expectedKwh": 20.8,
+      "irradiance": 5.2,
+      "createdAt": "2026-11-29T09:09:58.584Z"
+    },
+    {
+      "_id": "log_1796193974228",
+      "plantId": "plt_1795943317290",
+      "date": "2026-12-02",
+      "actualKwh": 5,
+      "expectedKwh": 20.8,
+      "irradiance": 5.2,
+      "createdAt": "2026-12-02T06:46:14.228Z"
+    }
+  ],
+  "bills": [
+    {
+      "_id": "bill_1795943440195",
+      "plantId": "plt_1795943317290",
+      "monthLabel": "Nov 2026",
+      "billExportUnits": 190,
+      "estimatedExportUnits": 240,
+      "billCreditAmount": 1235,
+      "mismatchPct": 20.83,
+      "isMismatch": true,
+      "tolerancePct": 5,
+      "createdAt": "2026-11-29T09:10:40.195Z"
+    },
+    {
+      "_id": "bill_1795978198036",
+      "plantId": "plt_1795943317290",
+      "monthLabel": "Nov 2026",
+      "billExportUnits": 190,
+      "estimatedExportUnits": 240,
+      "billCreditAmount": 1232,
+      "mismatchPct": 20.83,
+      "isMismatch": true,
+      "tolerancePct": 5,
+      "createdAt": "2026-11-29T18:49:58.036Z"
+    }
+  ]
+}
